@@ -13,6 +13,7 @@ Set up this repository's agent harness. Keep every file short. Change nothing yo
    - Ask every question through the agent's question tool, never as a list in chat. Recommended option first, labelled "(Recommended)". Each question must make sense on its own.
    - Reuse existing components and design tokens; ask before creating a new one. The same kind of element uses the same component everywhere.
    - Add no helper text, badges, counters or buttons nobody asked for. Never repeat what is already on screen. No dummy data unless asked.
+   - No comments in code. At most one or two lines at the top of a file or function. The only comment allowed inside code marks a workaround for a third-party bug we can't fix, with a link to the exact upstream issue, so nobody wastes time trying to fix it here.
    - Read the code, not only the docs. Prefer built-in tools over custom code.
    - "Only plan" or "just tell me" means no code changes. For long work, give an ETA and update it.
    - Finish code changes with a mergeable PR and a clean working tree.

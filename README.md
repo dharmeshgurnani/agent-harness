@@ -11,9 +11,10 @@ This is the setup behind the repos I run with coding agents, CodeOtter included:
 3. **`AGENTS.md` says what must stay true, not how the code works.** The code explains itself. The file holds decisions, plus one table of every rule a machine checks.
 4. **Fast checks or no checks.** Oxlint runs on every save and every agent turn, so the agent hears about a mistake before you do.
 5. **Agents don't decorate.** No invented UI, no dummy data, no helper text nobody asked for. Reuse what exists.
-6. **Questions are decisions, not chat.** The agent asks through its question tool, recommended answer first, so you can decide in one click.
-7. **Done means a pull request.** A mergeable PR and a clean tree, every time.
-8. **Pick the model for the job.** Name the model and effort per role, so you always know which model wrote the code.
+6. **Code speaks; comments don't.** At most one or two lines at the top of a file or function. The only comment allowed inside code marks a third-party bug we can't fix, with a link to the upstream issue, so nobody wastes an afternoon trying to fix it.
+7. **Questions are decisions, not chat.** The agent asks through its question tool, recommended answer first, so you can decide in one click.
+8. **Done means a pull request.** A mergeable PR and a clean tree, every time.
+9. **Pick the model for the job.** Name the model and effort per role, so you always know which model wrote the code.
 
 ## Install
 
