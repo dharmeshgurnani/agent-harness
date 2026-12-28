@@ -12,9 +12,10 @@ This is the setup behind the repos I run with coding agents, CodeOtter included:
 4. **Fast checks or no checks.** Oxlint runs on every save and every agent turn, so the agent hears about a mistake before you do.
 5. **Agents don't decorate.** No invented UI, no dummy data, no helper text nobody asked for. Reuse what exists.
 6. **Code speaks; comments don't.** At most one or two lines at the top of a file or function. The only comment allowed inside code marks a third-party bug we can't fix, with a link to the upstream issue, so nobody wastes an afternoon trying to fix it.
-7. **Questions are decisions, not chat.** The agent asks through its question tool, recommended answer first, so you can decide in one click.
-8. **Done means a pull request.** A mergeable PR and a clean tree, every time.
-9. **Pick the model for the job.** Name the model and effort per role, so you always know which model wrote the code.
+7. **Version what others depend on.** Every API starts at `/v1/`. Internal modules that will change a lot get a version too. A breaking change ships as `v2` next to `v1`, so nobody's code breaks overnight. Code with one caller stays unversioned.
+8. **Questions are decisions, not chat.** The agent asks through its question tool, recommended answer first, so you can decide in one click.
+9. **Done means a pull request.** A mergeable PR and a clean tree, every time.
+10. **Pick the model for the job.** Name the model and effort per role, so you always know which model wrote the code.
 
 ## Install
 

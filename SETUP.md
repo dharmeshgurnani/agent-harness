@@ -14,6 +14,7 @@ Set up this repository's agent harness. Keep every file short. Change nothing yo
    - Reuse existing components and design tokens; ask before creating a new one. The same kind of element uses the same component everywhere.
    - Add no helper text, badges, counters or buttons nobody asked for. Never repeat what is already on screen. No dummy data unless asked.
    - No comments in code. At most one or two lines at the top of a file or function. The only comment allowed inside code marks a workaround for a third-party bug we can't fix, with a link to the exact upstream issue, so nobody wastes time trying to fix it here.
+   - Version what others depend on. Every new HTTP API starts at `/v1/`. Internal modules or interfaces that are likely to change significantly get a version too (`v1/` folder or `*V1` export). A breaking change ships as `v2` next to `v1`, never as an edit to `v1`. Don't version code that only one caller uses.
    - Read the code, not only the docs. Prefer built-in tools over custom code.
    - "Only plan" or "just tell me" means no code changes. For long work, give an ETA and update it.
    - Finish code changes with a mergeable PR and a clean working tree.
