@@ -14,6 +14,7 @@ A starter `AGENTS.md` and lint setup for Claude Code, Codex and Cursor. Every on
 - **Versioned APIs**: `/v1/` from day one, and `v2` next to it, never on top of it.
 - **Clean agent habits**: no invented UI or dummy data, questions as one-click decisions, every task ends in a PR.
 - **A model per role**, so you know which model wrote what.
+- **[plain-replies](skills/plain-replies/SKILL.md)**, a skill for agent replies you can act on at once and cannot misread.
 
 ## Install
 
