@@ -1,25 +1,28 @@
 # agent-harness
 
-One prompt that makes AI coding agents follow your rules.
+**How Dharmesh Gurnani works with AI agents.**
 
-Agents ignore advice and obey checks. This harness turns your team's habits into an `AGENTS.md` the agent reads first, and every rule a machine can check into a lint error that tells the agent how to fix it.
+This is the setup behind the repos I run with coding agents, CodeOtter included: agents write most of the code, and the rules still hold. One prompt installs it in yours.
 
-## What you get
+## The rules I work by
 
-- **`AGENTS.md`** says what must stay true, not how the code works. Rules a machine checks live in one table; prose is for what only review can catch.
-- **File names are rules.** `api.net.ts` may call the network. `routes.http.ts` may import the framework. Anything else fails lint. Agents can't reach for `fetch` in the wrong place, and reviewers stop arguing about it.
-- **Oxlint** runs those checks fast enough for every save and every agent turn.
-- **Working rules** that stop the usual agent habits: invented UI, dummy data, questions dumped in chat, half-finished branches.
-- **A model per role**, so features and reviews get the strongest model and you know which one ran.
+1. **Agents ignore advice. They obey checks.** Write it down once. If it's broken twice, it becomes a lint error or a test whose message tells the agent how to fix it, and the prose is deleted.
+2. **The file name is the rule.** `api.net.ts` may touch the network. `routes.http.ts` may import the framework. Everything else fails lint. No agent reaches for `fetch` in the wrong place, and no reviewer argues about it.
+3. **`AGENTS.md` says what must stay true, not how the code works.** The code explains itself. The file holds decisions, plus one table of every rule a machine checks.
+4. **Fast checks or no checks.** Oxlint runs on every save and every agent turn, so the agent hears about a mistake before you do.
+5. **Agents don't decorate.** No invented UI, no dummy data, no helper text nobody asked for. Reuse what exists.
+6. **Questions are decisions, not chat.** The agent asks through its question tool, recommended answer first, so you can decide in one click.
+7. **Done means a pull request.** A mergeable PR and a clean tree, every time.
+8. **Pick the model for the job.** Name the model and effort per role, so you always know which model wrote the code.
 
-## Use it
+## Install
 
-Open [SETUP.md](SETUP.md), copy the prompt, and paste it into Claude Code, Codex or Cursor at the root of your repo. It ends in a pull request you review.
+Open [SETUP.md](SETUP.md), copy the prompt, and paste it into Claude Code, Codex or Cursor at the root of your repo. You review the pull request it opens.
 
-## The idea
+## Why it lasts
 
-A rule written once gets read. A rule broken twice gets a check, and its prose is deleted. The harness grows by turning reviews into tests, so it never turns into a wiki nobody reads.
+Most agent setups turn into a wiki nobody reads. This one shrinks: every review that catches a repeat mistake becomes a check, and the rule's prose disappears. Over time the harness is mostly tests, and the agent can't drift from it.
 
 ## License
 
-MIT
+MIT. Take it, fork it, make it yours.
