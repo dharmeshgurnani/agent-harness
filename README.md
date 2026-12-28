@@ -4,6 +4,8 @@
 
 This is the setup behind the repos I run with coding agents, CodeOtter included: agents write most of the code, and the rules still hold. One prompt installs it in yours.
 
+It isn't my whole setup. It's the part every one of my projects starts with. Each project then adds its own rules as it grows. Use it as your starter: it works best for software factories and complex systems, where many agents and people change the same code.
+
 ## The rules I work by
 
 1. **Agents ignore advice. They obey checks.** Write it down once. If it's broken twice, it becomes a lint error or a test whose message tells the agent how to fix it, and the prose is deleted.
